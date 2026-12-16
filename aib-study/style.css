@@ -9,3 +9,7 @@
 .button[aria-pressed="true"]{border-color:var(--red);color:var(--red)}
 @media(max-width:800px){.mobile-nav{grid-template-columns:repeat(8,1fr)}}
 @media(max-width:480px){.mock-foot{display:block}.mock-foot .button{margin-top:8px}}
+.basis{margin-top:14px;padding-top:12px;border-top:1px solid var(--line,#ddd)}
+.basis ul{margin:6px 0 0;padding-left:18px}
+.basis li{margin:6px 0;line-height:1.55}
+.basis a{font-weight:600}
