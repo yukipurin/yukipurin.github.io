@@ -52,7 +52,7 @@ const sources={
 };
 const bank=[];
 function add(id,task,source,stem,choices,correctCount){
-  if(!sources[source]||!Array.isArray(choices)||choices.length!==(correctCount===2?5:4))throw Error(id);
+  if(!sources[source]||!Array.isArray(choices)||choices.length!==({1:4,2:5,3:6})[correctCount])throw Error(id);
   const parsed=choices.map(v=>{const pos=v.indexOf('|');if(pos<0)throw Error(id);return {text:v.slice(0,pos),note:v.slice(pos+1)}});
   let seed=0;for(const ch of id)seed=(seed*31+ch.charCodeAt(0))>>>0;
   const order=parsed.map((_,i)=>i);
@@ -67,6 +67,7 @@ function add(id,task,source,stem,choices,correctCount){
 }
 window.AIB_Q=(id,task,source,stem,choices)=>add(id,task,source,stem,choices,1);
 window.AIB_M=(id,task,source,stem,choices)=>add(id,task,source,stem,choices,2);
+window.AIB_M3=(id,task,source,stem,choices)=>add(id,task,source,stem,choices,3);
 window.AIB_BANK=bank;
 window.AIB_SOURCES=sources;
 })();
