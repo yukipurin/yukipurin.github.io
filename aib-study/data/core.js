@@ -48,7 +48,19 @@ const sources={
   cafJourney:'https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/your-cloud-transformation-journey.html',
   cafOps:'https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/operations-perspective.html',
   dataGov:'https://aws.amazon.com/what-is/data-governance/',
-  mlops:'https://aws.amazon.com/what-is/mlops/'
+  mlops:'https://aws.amazon.com/what-is/mlops/',
+  scoping:'https://aws.amazon.com/ai/security/generative-ai-scoping-matrix/',
+  approve:'https://docs.aws.amazon.com/wellarchitected/latest/responsible-ai-lens/raiuc05-bp01.html',
+  reeval:'https://docs.aws.amazon.com/wellarchitected/latest/responsible-ai-lens/raier01-bp03.html',
+  brData:'https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html',
+  guardCf:'https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-content-filters-overview.html',
+  denied:'https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-denied-topics.html',
+  silos:'https://aws.amazon.com/what-is/data-silos/',
+  bedrockPricing:'https://aws.amazon.com/bedrock/pricing/',
+  label:'https://docs.aws.amazon.com/wellarchitected/latest/responsible-ai-lens/raidp02-bp03.html',
+  isoFaq:'https://aws.amazon.com/compliance/iso-42001-faqs/',
+  custom:'https://docs.aws.amazon.com/bedrock/latest/userguide/custom-models.html',
+  guardGr:'https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-contextual-grounding-check.html'
 };
 const bank=[];
 function add(id,task,source,stem,choices,correctCount){
